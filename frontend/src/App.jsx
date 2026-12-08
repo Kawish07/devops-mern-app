@@ -46,7 +46,7 @@ export default function App() {
 
   return (
     <main className="board">
-      <h1>Task board</h1>
+      <h1> My Task board</h1>
       <p className="count">{remaining} open, {tasks.length - remaining} done</p>
 
       <form onSubmit={onAdd} className="add">
